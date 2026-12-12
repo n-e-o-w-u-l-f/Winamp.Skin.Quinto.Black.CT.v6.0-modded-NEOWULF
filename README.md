@@ -1,5 +1,7 @@
 # NEOWULF Hellfire
 
+[English](README.md) · [Deutsch](README.de.md) · [Français](README.fr.md)
+
 Aktueller Stand: **Hellfire Reference / IN PROGRESS; native Prüfung vom 11. Oktober 2026**. Verbindlich ist `design/approved-reference.png`, die am 5. Oktober 2026 erneut bestätigte Metall-/Fire-LED-Vorlage. Die älteren R4.1/R5-Daten bleiben als Quellgeschichte erhalten.
 
 `tools/build_reference_skin.py` erzeugt daraus individuelle Modern-Skin-Fenster auf der hashgeprüften Quinto-Black-CT-5.1-Grundlage. `design/assets/` enthält getrennte neu erzeugte Produktionsgrafiken mit tatsächlichen Bildabmessungen und SHA256-Hashes. Eine Vergrößerung der ursprünglichen Vorlage wird nicht als neue 4K-Detailzeichnung ausgegeben.
